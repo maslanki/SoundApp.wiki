@@ -1,3 +1,3 @@
-Przydatne linki
-
-https://github.com/sheraz-nadeem/oboe_recorder_sample
+Do poprawnego dzialania wymagane są sklonowane nastepujace projekty:
+https://github.com/libsndfile/libsndfile
+https://github.com/google/oboe
